@@ -1,0 +1,199 @@
+{
+  "config": {
+    "MODEL_NAME": "yolov8s.pt",
+    "EPOCHS": 5,
+    "BATCH": 16,
+    "IMGSZ": 640,
+    "OPTIMIZER": "AdamW",
+    "LR0": 0.001,
+    "LRF": 0.01,
+    "WEIGHT_DECAY": 0.0005,
+    "PATIENCE": 10,
+    "SEED": 0,
+    "CONF_THR": 0.25,
+    "NMS_IOU": 0.7,
+    "CROWD_THRESHOLD": 50
+  },
+  "env": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "ultralytics": "8.4.250",
+    "opencv": "4.14.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "device": "Tesla T4",
+    "seed": 0
+  },
+  "splits": {
+    "train": 6471,
+    "val": 548,
+    "test": 1610
+  },
+  "n_test_gt_objects": 0,
+  "n_crowded": 0,
+  "n_sparse": 1610,
+  "best_epoch": 5,
+  "epochs_run": 5,
+  "baseline": {
+    "all": {
+      "precision": NaN,
+      "recall": NaN,
+      "mAP50": NaN,
+      "mAP50_95": NaN,
+      "AP50_per_class": {},
+      "recall_by_size": {
+        "small": NaN,
+        "medium": NaN,
+        "large": NaN
+      },
+      "gt_by_size": {
+        "small": 0,
+        "medium": 0,
+        "large": 0
+      },
+      "n_tp": 0,
+      "n_fp": 0,
+      "fp_per_image": 0.0,
+      "mean_conf_tp": NaN,
+      "mean_conf_fp": NaN,
+      "n_images": 1610
+    },
+    "crowded": {
+      "precision": NaN,
+      "recall": NaN,
+      "mAP50": NaN,
+      "mAP50_95": NaN,
+      "AP50_per_class": {},
+      "recall_by_size": {
+        "small": NaN,
+        "medium": NaN,
+        "large": NaN
+      },
+      "gt_by_size": {
+        "small": 0,
+        "medium": 0,
+        "large": 0
+      },
+      "n_tp": 0,
+      "n_fp": 0,
+      "fp_per_image": 0.0,
+      "mean_conf_tp": NaN,
+      "mean_conf_fp": NaN,
+      "n_images": 0
+    },
+    "sparse": {
+      "precision": NaN,
+      "recall": NaN,
+      "mAP50": NaN,
+      "mAP50_95": NaN,
+      "AP50_per_class": {},
+      "recall_by_size": {
+        "small": NaN,
+        "medium": NaN,
+        "large": NaN
+      },
+      "gt_by_size": {
+        "small": 0,
+        "medium": 0,
+        "large": 0
+      },
+      "n_tp": 0,
+      "n_fp": 0,
+      "fp_per_image": 0.0,
+      "mean_conf_tp": NaN,
+      "mean_conf_fp": NaN,
+      "n_images": 1610
+    }
+  },
+  "finetuned": {
+    "all": {
+      "precision": NaN,
+      "recall": NaN,
+      "mAP50": NaN,
+      "mAP50_95": NaN,
+      "AP50_per_class": {},
+      "recall_by_size": {
+        "small": NaN,
+        "medium": NaN,
+        "large": NaN
+      },
+      "gt_by_size": {
+        "small": 0,
+        "medium": 0,
+        "large": 0
+      },
+      "n_tp": 0,
+      "n_fp": 0,
+      "fp_per_image": 0.0,
+      "mean_conf_tp": NaN,
+      "mean_conf_fp": NaN,
+      "n_images": 1610
+    },
+    "crowded": {
+      "precision": NaN,
+      "recall": NaN,
+      "mAP50": NaN,
+      "mAP50_95": NaN,
+      "AP50_per_class": {},
+      "recall_by_size": {
+        "small": NaN,
+        "medium": NaN,
+        "large": NaN
+      },
+      "gt_by_size": {
+        "small": 0,
+        "medium": 0,
+        "large": 0
+      },
+      "n_tp": 0,
+      "n_fp": 0,
+      "fp_per_image": 0.0,
+      "mean_conf_tp": NaN,
+      "mean_conf_fp": NaN,
+      "n_images": 0
+    },
+    "sparse": {
+      "precision": NaN,
+      "recall": NaN,
+      "mAP50": NaN,
+      "mAP50_95": NaN,
+      "AP50_per_class": {},
+      "recall_by_size": {
+        "small": NaN,
+        "medium": NaN,
+        "large": NaN
+      },
+      "gt_by_size": {
+        "small": 0,
+        "medium": 0,
+        "large": 0
+      },
+      "n_tp": 0,
+      "n_fp": 0,
+      "fp_per_image": 0.0,
+      "mean_conf_tp": NaN,
+      "mean_conf_fp": NaN,
+      "n_images": 1610
+    }
+  },
+  "baseline_speed": {
+    "preprocess_ms": 1.4708492949978336,
+    "inference_ms": 7.112265149997938,
+    "postprocess_ms": 1.2125038050012904,
+    "total_ms": 9.795618249997062,
+    "fps": 102.0864609541414
+  },
+  "finetuned_speed": {
+    "preprocess_ms": 1.7528722099967808,
+    "inference_ms": 8.577827095005546,
+    "postprocess_ms": 1.3647560699979522,
+    "total_ms": 11.695455375000279,
+    "fps": 85.50329747207266
+  },
+  "official_finetuned_10class": {
+    "precision": 0.3797148163502163,
+    "recall": 0.2998471051158005,
+    "mAP50": 0.26211537739607527,
+    "mAP50_95": 0.1478913948919751
+  }
+}

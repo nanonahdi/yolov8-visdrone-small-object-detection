@@ -1,0 +1,10 @@
+Metric,Baseline (pretrained),Fine-tuned,Change
+Recall - small objects (<32x32 px),,,
+Recall - medium objects,,,
+Recall - large objects,,,
+False positives @0.25 (total),0.0,0.0,0.0
+False positives per image,0.0,0.0,0.0
+mAP@0.5 crowded (>= 50 objs),,,
+mAP@0.5 sparse (< 50 objs),,,
+Recall crowded,,,
+Recall sparse,,,

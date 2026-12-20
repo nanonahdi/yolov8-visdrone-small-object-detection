@@ -1,0 +1,6 @@
+image,GT objects,baseline detections,fine-tuned detections,GT found by baseline,GT found by fine-tuned,mean conf baseline,mean conf fine-tuned,mean conf on objects found by BOTH (base / ft)
+9999941_00000_d_0000021.jpg,0,1,34,0,0,,,-
+9999986_00000_d_0000054.jpg,0,13,14,0,0,,,-
+9999952_00000_d_0000028.jpg,0,2,4,0,0,,,-
+0000078_06586_d_0000019.jpg,0,14,17,0,0,,,-
+9999938_00000_d_0000279.jpg,0,2,22,0,0,,,-

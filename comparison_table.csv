@@ -1,0 +1,7 @@
+Metric,Baseline (pretrained),Fine-tuned,Change
+"Precision (conf 0.25, IoU 0.5)",,,
+"Recall (conf 0.25, IoU 0.5)",,,
+mAP@0.5,,,
+mAP@0.5:0.95,,,
+Inference time (ms/image),9.795618249997062,11.695455375000279,1.8998371250032164
+FPS,102.0864609541414,85.50329747207266,-16.58316348206874

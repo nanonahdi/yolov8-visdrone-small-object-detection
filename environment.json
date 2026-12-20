@@ -1,0 +1,10 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.250",
+  "opencv": "4.14.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "device": "Tesla T4",
+  "seed": 0
+}
